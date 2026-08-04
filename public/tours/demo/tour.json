@@ -1,0 +1,477 @@
+{
+  "name": "Vzorový byt",
+  "startNodeId": "vstupna-hala",
+  "variants": [
+    {
+      "id": "den",
+      "label": "Deň",
+      "suffix": ""
+    }
+  ],
+  "defaultVariant": "den",
+  "floors": [
+    {
+      "id": "floor-1",
+      "label": "Prízemie",
+      "image": "prizemie.png",
+      "rooms": [
+        {
+          "nodeId": "vstupna-hala",
+          "x": 0.1898,
+          "y": 0.7481,
+          "label": "Vstupná hala"
+        },
+        {
+          "nodeId": "obyvacka-1",
+          "x": 0.294,
+          "y": 0.4613,
+          "label": "Obývačka 1"
+        },
+        {
+          "nodeId": "jedalensky-stol",
+          "x": 0.2523,
+          "y": 0.2809,
+          "label": "Jedálenský stôl"
+        },
+        {
+          "nodeId": "kuchyna",
+          "x": 0.1169,
+          "y": 0.2809,
+          "label": "Kuchyňa"
+        },
+        {
+          "nodeId": "obyvacka-2",
+          "x": 0.4919,
+          "y": 0.1976,
+          "label": "Obývačka 2"
+        },
+        {
+          "nodeId": "sedacka",
+          "x": 0.6377,
+          "y": 0.3965,
+          "label": "Sedačka"
+        },
+        {
+          "nodeId": "pracovna",
+          "x": 0.603,
+          "y": 0.6926,
+          "label": "Pracovňa"
+        },
+        {
+          "nodeId": "kupelna-prizemie-sprcha",
+          "x": 0.1273,
+          "y": 0.5769,
+          "label": "Kúpeľňa prízemie - sprcha"
+        },
+        {
+          "nodeId": "kupelna-prizemie",
+          "x": 0.1724,
+          "y": 0.489,
+          "label": "Kúpeľňa prízemie"
+        }
+      ]
+    },
+    {
+      "id": "floor-1785835949838",
+      "label": "Poschodie",
+      "image": "poschodie.png",
+      "rooms": [
+        {
+          "nodeId": "schodisko",
+          "x": 0.5231,
+          "y": 0.5446,
+          "label": "Schodisko"
+        },
+        {
+          "nodeId": "galeria",
+          "x": 0.7627,
+          "y": 0.5307,
+          "label": "Galéria"
+        },
+        {
+          "nodeId": "izba",
+          "x": 0.7245,
+          "y": 0.7805,
+          "label": "Izba"
+        },
+        {
+          "nodeId": "chodba-poschodie",
+          "x": 0.3808,
+          "y": 0.5585,
+          "label": "Chodba poschodie"
+        },
+        {
+          "nodeId": "spalna",
+          "x": 0.3426,
+          "y": 0.3226,
+          "label": "Spálňa"
+        },
+        {
+          "nodeId": "satnik",
+          "x": 0.2384,
+          "y": 0.5076,
+          "label": "Šatník"
+        },
+        {
+          "nodeId": "kupelna-poschodie",
+          "x": 0.2558,
+          "y": 0.7805,
+          "label": "Kúpeľňa poschodie"
+        },
+        {
+          "nodeId": "kupelna-poschodie-sprcha",
+          "x": 0.2106,
+          "y": 0.8822,
+          "label": "Kúpeľňa poschodie - sprcha"
+        },
+        {
+          "nodeId": "wc",
+          "x": 0.3877,
+          "y": 0.8684,
+          "label": "WC"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "obyvacka-1",
+      "name": "Obývačka 1",
+      "panorama": "2_obyvacka1.webp",
+      "floor": "floor-1",
+      "links": [
+        {
+          "nodeId": "vstupna-hala",
+          "yaw": 2.0169,
+          "pitch": -0.5581
+        },
+        {
+          "nodeId": "jedalensky-stol",
+          "yaw": 4.2826,
+          "pitch": -0.4908
+        },
+        {
+          "nodeId": "obyvacka-2",
+          "yaw": 5.5673,
+          "pitch": -0.6147
+        },
+        {
+          "nodeId": "sedacka",
+          "yaw": 6.0336,
+          "pitch": -0.6346
+        },
+        {
+          "nodeId": "schodisko",
+          "yaw": 0.6578,
+          "pitch": -0.603
+        },
+        {
+          "nodeId": "kupelna-prizemie",
+          "yaw": 2.7838,
+          "pitch": -0.8073
+        }
+      ]
+    },
+    {
+      "id": "vstupna-hala",
+      "name": "Vstupná hala",
+      "panorama": "1_predsien.webp",
+      "floor": "floor-1",
+      "links": [
+        {
+          "nodeId": "obyvacka-1",
+          "yaw": 5.243,
+          "pitch": -0.4133
+        }
+      ]
+    },
+    {
+      "id": "jedalensky-stol",
+      "name": "Jedálenský stôl",
+      "panorama": "3_jedalensky_stol.webp",
+      "floor": "floor-1",
+      "links": [
+        {
+          "nodeId": "kuchyna",
+          "yaw": 2.7061,
+          "pitch": -0.6173
+        },
+        {
+          "nodeId": "obyvacka-1",
+          "yaw": 1.0227,
+          "pitch": -0.6875
+        },
+        {
+          "nodeId": "obyvacka-2",
+          "yaw": 5.8567,
+          "pitch": -0.4591
+        }
+      ]
+    },
+    {
+      "id": "kuchyna",
+      "name": "Kuchyňa",
+      "panorama": "4_kuchyna.webp",
+      "floor": "floor-1",
+      "links": [
+        {
+          "nodeId": "jedalensky-stol",
+          "yaw": 6.2795,
+          "pitch": -0.6573
+        }
+      ]
+    },
+    {
+      "id": "obyvacka-2",
+      "name": "Obývačka 2",
+      "panorama": "5_obyvacka2.webp",
+      "floor": "floor-1",
+      "links": [
+        {
+          "nodeId": "jedalensky-stol",
+          "yaw": 3.0267,
+          "pitch": -0.4223
+        },
+        {
+          "nodeId": "sedacka",
+          "yaw": 0.6679,
+          "pitch": -0.5693
+        },
+        {
+          "nodeId": "obyvacka-1",
+          "yaw": 2.2122,
+          "pitch": -0.5349
+        }
+      ]
+    },
+    {
+      "id": "sedacka",
+      "name": "Sedačka",
+      "panorama": "6_sedacka.webp",
+      "floor": "floor-1",
+      "links": [
+        {
+          "nodeId": "obyvacka-2",
+          "yaw": 4.391,
+          "pitch": -0.401
+        },
+        {
+          "nodeId": "obyvacka-1",
+          "yaw": 3.0586,
+          "pitch": -0.2967
+        },
+        {
+          "nodeId": "pracovna",
+          "yaw": 1.9204,
+          "pitch": -0.3355
+        }
+      ]
+    },
+    {
+      "id": "pracovna",
+      "name": "Pracovňa",
+      "panorama": "7_pracovna.webp",
+      "floor": "floor-1",
+      "links": [
+        {
+          "nodeId": "sedacka",
+          "yaw": 4.4098,
+          "pitch": -0.5569
+        },
+        {
+          "nodeId": "obyvacka-1",
+          "yaw": 3.6753,
+          "pitch": -0.6545
+        }
+      ]
+    },
+    {
+      "id": "kupelna-prizemie",
+      "name": "Kúpeľňa prízemie",
+      "panorama": "8_kupelna1_1.webp",
+      "floor": "floor-1",
+      "links": [
+        {
+          "nodeId": "kupelna-prizemie-sprcha",
+          "yaw": 2.8924,
+          "pitch": -0.882
+        },
+        {
+          "nodeId": "obyvacka-1",
+          "yaw": 6.2272,
+          "pitch": -0.6353
+        }
+      ]
+    },
+    {
+      "id": "kupelna-prizemie-sprcha",
+      "name": "Kúpeľňa prízemie - sprcha",
+      "panorama": "9_kupelna1_2.webp",
+      "floor": "floor-1",
+      "links": [
+        {
+          "nodeId": "kupelna-prizemie",
+          "yaw": 4.9382,
+          "pitch": -0.614
+        }
+      ]
+    },
+    {
+      "id": "galeria",
+      "name": "Galéria",
+      "panorama": "11_schodisko2.webp",
+      "floor": "floor-1785835949838",
+      "links": [
+        {
+          "nodeId": "schodisko",
+          "yaw": 3.131,
+          "pitch": -0.527
+        },
+        {
+          "nodeId": "izba",
+          "yaw": 1.3233,
+          "pitch": -0.7195
+        }
+      ]
+    },
+    {
+      "id": "schodisko",
+      "name": "Schodisko",
+      "panorama": "10_schodisko.webp",
+      "floor": "floor-1785835949838",
+      "links": [
+        {
+          "nodeId": "galeria",
+          "yaw": 6.2616,
+          "pitch": -0.7227
+        },
+        {
+          "nodeId": "obyvacka-1",
+          "yaw": 1.7927,
+          "pitch": -0.9211
+        },
+        {
+          "nodeId": "chodba-poschodie",
+          "yaw": 2.9518,
+          "pitch": -0.8358
+        }
+      ]
+    },
+    {
+      "id": "izba",
+      "name": "Izba",
+      "panorama": "12_izba.webp",
+      "floor": "floor-1785835949838",
+      "links": [
+        {
+          "nodeId": "galeria",
+          "yaw": 4.5709,
+          "pitch": -0.6415
+        }
+      ]
+    },
+    {
+      "id": "chodba-poschodie",
+      "name": "Chodba poschodie",
+      "panorama": "13_chodba.webp",
+      "floor": "floor-1785835949838",
+      "links": [
+        {
+          "nodeId": "spalna",
+          "yaw": 4.662,
+          "pitch": -0.4309
+        },
+        {
+          "nodeId": "kupelna-poschodie",
+          "yaw": 2.079,
+          "pitch": -0.584
+        },
+        {
+          "nodeId": "wc",
+          "yaw": 1.5741,
+          "pitch": -0.5513
+        },
+        {
+          "nodeId": "schodisko",
+          "yaw": 0.0867,
+          "pitch": -0.7513
+        }
+      ]
+    },
+    {
+      "id": "spalna",
+      "name": "Spálňa",
+      "panorama": "14_spalna.webp",
+      "floor": "floor-1785835949838",
+      "links": [
+        {
+          "nodeId": "satnik",
+          "yaw": 2.1111,
+          "pitch": -0.5809
+        },
+        {
+          "nodeId": "chodba-poschodie",
+          "yaw": 0.9965,
+          "pitch": -0.494
+        }
+      ]
+    },
+    {
+      "id": "satnik",
+      "name": "Šatník",
+      "panorama": "15_satnik.webp",
+      "floor": "floor-1785835949838",
+      "links": [
+        {
+          "nodeId": "spalna",
+          "yaw": 5.116,
+          "pitch": -0.612
+        }
+      ]
+    },
+    {
+      "id": "kupelna-poschodie",
+      "name": "Kúpeľňa poschodie",
+      "panorama": "16_kupelna2_1.webp",
+      "floor": "floor-1785835949838",
+      "links": [
+        {
+          "nodeId": "chodba-poschodie",
+          "yaw": 5.8153,
+          "pitch": -0.5456
+        },
+        {
+          "nodeId": "kupelna-poschodie-sprcha",
+          "yaw": 1.5378,
+          "pitch": -0.6017
+        }
+      ]
+    },
+    {
+      "id": "kupelna-poschodie-sprcha",
+      "name": "Kúpeľňa poschodie - sprcha",
+      "panorama": "17_kupelna2_2.webp",
+      "floor": "floor-1785835949838",
+      "links": [
+        {
+          "nodeId": "kupelna-poschodie",
+          "yaw": 4.5471,
+          "pitch": -0.7674
+        }
+      ]
+    },
+    {
+      "id": "wc",
+      "name": "WC",
+      "panorama": "18_wc.webp",
+      "floor": "floor-1785835949838",
+      "links": [
+        {
+          "nodeId": "chodba-poschodie",
+          "yaw": 4.6993,
+          "pitch": -0.6381
+        }
+      ]
+    }
+  ]
+}
