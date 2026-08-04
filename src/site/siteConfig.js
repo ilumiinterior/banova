@@ -38,7 +38,7 @@ export const siteConfig = {
 
   // Obsah stránky — bloky v poradí. Typy: text | carousel | button | cards | variants.
   blocks: [
-    { type: 'text', style: 'heading', align: 'center', text: 'Rezidencia Hodžova' },
+    { type: 'text', style: 'heading', align: 'center', text: 'Projekt Bánová' },
     {
       type: 'text',
       style: 'paragraph',
